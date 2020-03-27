@@ -1,2 +1,2 @@
 
-![Splash](https://imgur.com/8JigjJi)![Main activity](https://imgur.com/MK3UR9X)![Country wise report activity](https://imgur.com/aC3Iigx)
+![Splash](https://i.imgur.com/8JigjJi.png)![Main](https://i.imgur.com/MK3UR9X.png)![Report](https://i.imgur.com/aC3Iigx.png)
